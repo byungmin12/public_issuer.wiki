@@ -1,3 +1,4 @@
+```
 ├── README.md // 프로젝트 설정 및 실행 방법
 ├── package-lock.json
 ├── package.json 
@@ -17,3 +18,5 @@
 │   ├── stores // 전역 상태 관리 폴더 (recoil)
 │   └── index.tsx
 └── tsconfig.json // typescript 설정
+
+```
